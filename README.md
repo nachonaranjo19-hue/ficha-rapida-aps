@@ -2,8 +2,6 @@
 
 Extensiones de navegador de código abierto para **reducir el tiempo de registro en la ficha clínica electrónica** en la Atención Primaria de Salud (APS) de Chile. Así, el equipo de salud puede dedicar más tiempo a mirar al paciente, examinarlo y construir un vínculo terapéutico.
 
-> Proyecto iniciado en el CESFAM Santa Laura (El Bosque, Santiago). Abierto a cualquier centro de salud que quiera usarlo, adaptarlo o contribuir.
-
 ## ¿Qué hace?
 
 Muchas fichas electrónicas de APS (por ejemplo, RAYEN) se completan copiando y pegando plantillas de texto plano que luego se rellenan a mano. **Ficha Rápida APS** reemplaza ese proceso por formularios estructurados:
