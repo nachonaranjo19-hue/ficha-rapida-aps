@@ -1,0 +1,33 @@
+{
+  "id": "control-cardiovascular",
+  "nombre": "Control cardiovascular (ejemplo)",
+  "nota": "Plantilla de ejemplo. Debe ser revisada y validada por el equipo clínico antes de usarla.",
+  "campos": [
+    { "id": "motivo", "label": "Motivo de consulta", "tipo": "text", "ancho": true },
+    { "id": "pas", "label": "PA sistólica", "tipo": "number", "unidad": "mmHg" },
+    { "id": "pad", "label": "PA diastólica", "tipo": "number", "unidad": "mmHg" },
+    { "id": "fc", "label": "FC", "tipo": "number", "unidad": "lpm" },
+    { "id": "peso", "label": "Peso", "tipo": "number", "unidad": "kg" },
+    { "id": "talla", "label": "Talla", "tipo": "number", "unidad": "cm" },
+    { "id": "imc", "label": "IMC", "tipo": "calculado", "calculo": "imc", "unidad": "kg/m²" },
+    { "id": "pa_meta", "label": "PA < 140/90", "tipo": "calculado", "calculo": "pa_meta" },
+    { "id": "adherencia", "label": "Adherencia a fármacos", "tipo": "select", "opciones": ["", "Buena", "Parcial", "Mala"] },
+    { "id": "ram", "label": "Reacciones adversas", "tipo": "text" },
+    { "id": "farmacos", "label": "Fármacos actuales", "tipo": "textarea", "ancho": true },
+    { "id": "plan", "label": "Plan e indicaciones", "tipo": "textarea", "ancho": true },
+    { "id": "proximo", "label": "Próximo control", "tipo": "text", "ancho": true }
+  ],
+  "salida": [
+    "CONTROL CARDIOVASCULAR",
+    "Motivo: {{motivo}}",
+    "PA: {{pas}}/{{pad}} mmHg",
+    "FC: {{fc}} lpm",
+    "Peso: {{peso}} kg | Talla: {{talla}} cm | IMC: {{imc}} kg/m²",
+    "PA en meta (<140/90): {{pa_meta}}",
+    "Adherencia a fármacos: {{adherencia}}",
+    "RAM: {{ram}}",
+    "Fármacos: {{farmacos}}",
+    "Plan: {{plan}}",
+    "Próximo control: {{proximo}}"
+  ]
+}

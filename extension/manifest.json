@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Ficha Rápida APS",
+  "version": "0.1.0",
+  "description": "Formularios estructurados que generan el texto del registro clínico para copiar y pegar en la ficha electrónica. Todo se procesa localmente.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ficha Rápida APS"
+  },
+  "permissions": ["clipboardWrite"]
+}

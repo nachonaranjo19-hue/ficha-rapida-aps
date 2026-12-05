@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body {
+  width: 420px;
+  margin: 0;
+  padding: 12px 14px;
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1f2933;
+  background: #f7f9fa;
+}
+header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+h1 { font-size: 15px; margin: 0; color: #0b6e4f; }
+select, input, textarea {
+  font: inherit;
+  padding: 5px 7px;
+  border: 1px solid #c5ced6;
+  border-radius: 6px;
+  background: #fff;
+  width: 100%;
+}
+header select { width: auto; max-width: 230px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; }
+.campo { display: flex; flex-direction: column; gap: 3px; }
+.campo.ancho { grid-column: 1 / -1; }
+.campo label { font-weight: 600; font-size: 12px; }
+.campo .unidad { font-weight: 400; color: #6b7785; }
+.calculado { background: #eef6f2; color: #0b6e4f; font-weight: 600; }
+.salida { margin-top: 12px; }
+.salida label { font-weight: 600; font-size: 12px; }
+textarea { resize: vertical; font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+.acciones { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+button {
+  font: inherit; font-weight: 600;
+  padding: 6px 14px;
+  border: 0; border-radius: 6px;
+  background: #0b6e4f; color: #fff; cursor: pointer;
+}
+button.secundario { background: #e3e8ec; color: #1f2933; }
+#aviso { color: #0b6e4f; font-size: 12px; }
+footer { margin-top: 10px; font-size: 11px; color: #6b7785; text-align: center; }

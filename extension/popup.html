@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ficha Rápida APS</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Ficha Rápida APS</h1>
+    <select id="selector-plantilla" aria-label="Plantilla"></select>
+  </header>
+
+  <form id="formulario" autocomplete="off"></form>
+
+  <section class="salida">
+    <label for="texto-salida">Texto para la ficha</label>
+    <textarea id="texto-salida" rows="10" readonly></textarea>
+    <div class="acciones">
+      <button id="btn-copiar" type="button">Copiar</button>
+      <button id="btn-limpiar" type="button" class="secundario">Limpiar</button>
+      <span id="aviso" role="status"></span>
+    </div>
+  </section>
+
+  <footer>Nada sale de tu navegador. No se guardan datos de pacientes.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
